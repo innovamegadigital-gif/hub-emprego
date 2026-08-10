@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://hubemprego.com.br/</loc><changefreq>weekly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://hubemprego.com.br/sobre</loc><priority>0.6</priority></url>
+  <url><loc>https://hubemprego.com.br/contato</loc><priority>0.6</priority></url>
+  <url><loc>https://hubemprego.com.br/blog</loc><priority>0.5</priority></url>
+  <url><loc>https://hubemprego.com.br/carreiras</loc><priority>0.5</priority></url>
+  <url><loc>https://hubemprego.com.br/api</loc><priority>0.4</priority></url>
+  <url><loc>https://hubemprego.com.br/privacidade</loc><priority>0.4</priority></url>
+  <url><loc>https://hubemprego.com.br/termos</loc><priority>0.4</priority></url>
+  <url><loc>https://hubemprego.com.br/termos-candidato</loc><priority>0.4</priority></url>
+  <url><loc>https://hubemprego.com.br/termos-empresa</loc><priority>0.4</priority></url>
+  <url><loc>https://hubemprego.com.br/contrato-de-prestacao</loc><priority>0.4</priority></url>
+  <url><loc>https://hubemprego.com.br/politica-de-cobranca</loc><priority>0.4</priority></url>
+  <url><loc>https://hubemprego.com.br/garantia-de-reposicao</loc><priority>0.4</priority></url>
+  <url><loc>https://hubemprego.com.br/direitos-lgpd</loc><priority>0.4</priority></url>
+  <url><loc>https://hubemprego.com.br/aviso-ia</loc><priority>0.4</priority></url>
+  <url><loc>https://hubemprego.com.br/aviso-disc</loc><priority>0.4</priority></url>
+  <url><loc>https://hubemprego.com.br/fontes-de-vagas</loc><priority>0.4</priority></url>
+  <url><loc>https://hubemprego.com.br/uso-aceitavel</loc><priority>0.3</priority></url>
+  <url><loc>https://hubemprego.com.br/seguranca</loc><priority>0.4</priority></url>
+  <url><loc>https://hubemprego.com.br/cookies</loc><priority>0.3</priority></url>
+</urlset>
